@@ -6,8 +6,8 @@ Willkommen im ich-kann-klima wiki!
 
 # Informationen
 
-- [Linksammlung](links)
-- [Datenquellen](data)
+- [Linksammlung](Linksammlung)
+- [Datenquellen](Datenquellen)
 
 # Spielidee
 

@@ -12,4 +12,4 @@ Willkommen im ich-kann-klima wiki!
 # Spielidee
 
 - [Zielgruppen](target-groups)
-- [Spielablauf](gameplay)
+- [Spielablauf](Spielablauf)

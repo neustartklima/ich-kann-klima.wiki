@@ -1,0 +1,1 @@
+Leute mit prinzipiellem Interesse am Klima, die aber noch unentschlossen sind und auch ein Informationsbedürfnis haben.

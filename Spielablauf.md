@@ -5,13 +5,7 @@ Du triffst Entscheidungen (Steuern oder Subventionen) in unterschiedlichen Berei
 - [Energiewirtschaft](Bereich-Energiewirtschaft)
 - [Mobilität](Bereich-Mobilität)
 - [Ernährung](Bereich-Ernährung)
-  - Fleischsubventionen abbauen
-  - Kleinbauern unterstützen
 - [Wohnen und Bauen](Bereich-Wohnen-und-Bauen)
-  - Sämtliche Förderungen (Sanierung, KfW, KWK, EEG) werden zurückgenommen
-  - Dämmung von Wohngebäuden fördern
-  - Förderung erneuerbarer Heiztechnologien und dezentraler KWK
-  - Neubau nur mit 100% Erneuerbaren erlauben
 - [Industrie](Bereich-Industrie)
 - ...
 

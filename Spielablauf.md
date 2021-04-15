@@ -4,18 +4,6 @@ Du triffst Entscheidungen (Steuern oder Subventionen) in unterschiedlichen Berei
 
 - [Energiewirtschaft](Bereich-Energiewirtschaft)
 - [Mobilität](Bereich-Mobilität)
-  - Individualverkehr
-    - Abschaffung der Mineralölsteuer / Ausbau von Straßen
-    - Autos in Innenstädten verbieten
-    - Abschaffung von Diesel / Dienstwagen Privilegien
-    - Es dürfen nur noch emmissionsfreie Autos verkauft werden
-    - Elektromobilität subventionieren
-  - Fliegen
-    - Kerosin besteuern
-  - ÖPNV
-    - Nahverkehr Preise senken
-    - Nahverkehr kostenlos
-    - Fernverkehr Verbindungen ausbauen
 - [Ernährung](Bereich-Ernährung)
   - Fleischsubventionen abbauen
   - Kleinbauern unterstützen

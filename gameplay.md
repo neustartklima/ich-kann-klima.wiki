@@ -1,11 +1,5 @@
 Du bist Politiker und musst die Entscheidungen treffen, jeweils einmal im Jahr.
 
-Dein Erfolg misst sich an Key Indicators:
-
-- CO2
-- Schulden
-- Beliebtheit
-
 Du triffst Entscheidungen (Steuern oder Subventionen) in unterschiedlichen Bereichen:
 
 - Energiewirtschaft
@@ -27,3 +21,11 @@ Du triffst Entscheidungen (Steuern oder Subventionen) in unterschiedlichen Berei
   - Neubau nur mit 100% Erneuerbaren erlauben
 - Industrie
 - ...
+
+Dein Erfolg misst sich an Key Indicators, deren Veränderung du jederzeit einsehen kannst:
+
+- CO2-Entstehung
+- Schuldenberg
+- Wirtschaftsleistung
+- Arbeitslosenquote
+- Beliebtheit in der Bevölkerung

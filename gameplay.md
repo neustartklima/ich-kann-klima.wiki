@@ -10,20 +10,20 @@ Du triffst Entscheidungen (Steuern oder Subventionen) in unterschiedlichen Berei
 
 - Energiewirtschaft
   - Kohle abschaffen
-  - Kernenergie
-  - Windkraft
-  - Solarstrom
+  - Kernenergienutzung verlängern
+  - Windkraft ausbauen oder stoppen
+  - Solarstrom subventionieren
 - Mobilität
-  - Elektromobilität
-  - Fliegen
+  - Elektromobilität subventionieren
+  - Fliegen: Kerosin besteuern
   - ÖPNV
-    - Nahverkehr
-    - Fernverkehr
+    - Nahverkehr Preise senken
+    - Fernverkehr Verbindungen ausbauen
 - Ernährung
-  - Fleisch vs. Vegetarisch vs. Vegan
-  - Industrielle Landwirtschaft
+  - Fleichsubventionen abbauen
+  - Kleinbauern unterstützen
 - Wohnen und Bauen
-  - Sanierung
-  - Neubau
+  - Sanierung von Wohngebäuden fördern
+  - Neubau nur mit 100% Erneuerbaren erlauben
 - Industrie
 - ...

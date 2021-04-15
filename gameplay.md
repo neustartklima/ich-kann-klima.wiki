@@ -1,31 +1,46 @@
 Du bist Politiker und musst die Entscheidungen treffen, jeweils einmal im Jahr.
 
-Du triffst Entscheidungen (Steuern oder Subventionen) in unterschiedlichen Bereichen:
+Du triffst Entscheidungen (Steuern oder Subventionen) in unterschiedlichen Bereichen - oder du lässt es bleiben (entscheidest nicht):
 
 - Energiewirtschaft
-  - Kohle abschaffen
+  - Kohle sofort abschaffen
+  - Der Energiemix wird dem Markt überlassen
   - Kernenergienutzung verlängern
-  - Windkraft ausbauen oder stoppen
+  - Subventionen für Windkraft
+  - Abstandsregel für Windkraftanlagen verschärfen
   - Solarstrom subventionieren
+  - Erneuerbare Energien müssen sich selbst rechnen (keine Subventionen mehr)
+  - Wasserstofftechnologie fördern
 - Mobilität
-  - Elektromobilität subventionieren
-  - Fliegen: Kerosin besteuern
+  - Individualverkehr
+    - Abschaffung der Mineralölsteuer / Ausbau von Straßen
+    - Autos in Innenstädten verbieten
+    - Abschaffung von Diesel / Dienstwagen Privilegien
+    - Es dürfen nur noch emmissionsfreie Autos verkauft werden
+    - Elektromobilität subventionieren
+  - Fliegen
+    - Kerosin besteuern
   - ÖPNV
     - Nahverkehr Preise senken
+    - Nahverkehr kostenlos
     - Fernverkehr Verbindungen ausbauen
 - Ernährung
-  - Fleichsubventionen abbauen
+  - Fleischsubventionen abbauen
   - Kleinbauern unterstützen
 - Wohnen und Bauen
-  - Sanierung von Wohngebäuden fördern
+  - Sämtliche Förderungen (Sanierung, KfW, KWK, EEG) werden zurückgenommen
+  - Dämmung von Wohngebäuden fördern
+  - Förderung erneuerbarer Heiztechnologien und dezentraler KWK
   - Neubau nur mit 100% Erneuerbaren erlauben
 - Industrie
 - ...
 
-Dein Erfolg misst sich an Key Indicators, deren Veränderung du jederzeit einsehen kannst:
+Die meisten Maßnahmen kosten etwas, die Steuereinnahmen sind mitunter ebenfalls davon abhängig (positiv wie negativ). Das bestimmt, wie viele Schulden pro Jahr du machst. 
 
-- CO2-Entstehung
+Dein Erfolg misst sich an Indikatoren, die sich jährlich aktualisieren:
+
+- CO2-Entstehung (ggf. vom Restbudget herunter gerechnet)
 - Schuldenberg
 - Wirtschaftsleistung
 - Arbeitslosenquote
-- Beliebtheit in der Bevölkerung
+- Beliebtheit in der Bevölkerung (wirst du wiedergewählt?)

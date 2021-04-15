@@ -2,16 +2,8 @@ Du bist Politiker und musst die Entscheidungen treffen, jeweils einmal im Jahr.
 
 Du triffst Entscheidungen (Steuern oder Subventionen) in unterschiedlichen Bereichen - oder du lässt es bleiben (entscheidest nicht):
 
-- Energiewirtschaft
-  - Kohle sofort abschaffen
-  - Der Energiemix wird dem Markt überlassen
-  - Kernenergienutzung verlängern
-  - Subventionen für Windkraft
-  - Abstandsregel für Windkraftanlagen verschärfen
-  - Solarstrom subventionieren
-  - Erneuerbare Energien müssen sich selbst rechnen (keine Subventionen mehr)
-  - Wasserstofftechnologie fördern
-- Mobilität
+- [Energiewirtschaft](Bereich-Energiewirtschaft)
+- [Mobilität](Bereich-Mobilität)
   - Individualverkehr
     - Abschaffung der Mineralölsteuer / Ausbau von Straßen
     - Autos in Innenstädten verbieten
@@ -24,15 +16,15 @@ Du triffst Entscheidungen (Steuern oder Subventionen) in unterschiedlichen Berei
     - Nahverkehr Preise senken
     - Nahverkehr kostenlos
     - Fernverkehr Verbindungen ausbauen
-- Ernährung
+- [Ernährung](Bereich-Ernährung)
   - Fleischsubventionen abbauen
   - Kleinbauern unterstützen
-- Wohnen und Bauen
+- [Wohnen und Bauen](Bereich-Wohnen-und-Bauen)
   - Sämtliche Förderungen (Sanierung, KfW, KWK, EEG) werden zurückgenommen
   - Dämmung von Wohngebäuden fördern
   - Förderung erneuerbarer Heiztechnologien und dezentraler KWK
   - Neubau nur mit 100% Erneuerbaren erlauben
-- Industrie
+- [Industrie](Bereich-Industrie)
 - ...
 
 Die meisten Maßnahmen kosten etwas, die Steuereinnahmen sind mitunter ebenfalls davon abhängig (positiv wie negativ). Das bestimmt, wie viele Schulden pro Jahr du machst. 

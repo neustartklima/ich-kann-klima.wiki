@@ -1,0 +1,14 @@
+# Entscheidungsmöglichkeiten
+- Individualverkehr
+  - Abschaffung der Mineralölsteuer / Ausbau von Straßen
+  - Autos in Innenstädten verbieten
+  - Abschaffung von Diesel / Dienstwagen Privilegien
+  - Es dürfen nur noch emmissionsfreie Autos verkauft werden
+  - Elektromobilität subventionieren
+- Fliegen
+  - Kerosin besteuern
+  - Regionalflughäfen nicht mehr subventionieren
+- ÖPNV
+  - Nahverkehr Preise senken
+  - Nahverkehr kostenlos
+  - Fernverkehr Verbindungen ausbauen

@@ -11,5 +11,5 @@ Willkommen im ich-kann-klima wiki!
 
 # Spielidee
 
-- [Zielgruppen](target-groups)
+- [Zielgruppen](Zielgruppen)
 - [Spielablauf](Spielablauf)

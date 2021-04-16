@@ -1,6 +1,14 @@
-Du bist Politiker und musst die Entscheidungen treffen, jeweils einmal im Jahr.
+Du bist Klimakanzler:in und musst Entscheidungen treffen, jeweils einmal im Jahr.
 
-Du triffst Entscheidungen (Steuern oder Subventionen) in unterschiedlichen Bereichen - oder du lässt es bleiben (entscheidest nicht):
+Politische Akteure liefern die Gesetzesvorschläge, über die du entscheiden kannst. Diese haben Folgen für
+
+- CO2-Entstehung (ggf. vom Restbudget herunter gerechnet)
+- Schuldenberg
+- Wirtschaftsleistung
+- Arbeitslosenquote
+- Beliebtheit in der Bevölkerung (wirst du wiedergewählt?)
+
+In diesen Bereichen kannst du Entscheidungen treffen:
 
 - [Energiewirtschaft](Bereich-Energiewirtschaft)
 - [Mobilität](Bereich-Mobilität)
@@ -9,12 +17,6 @@ Du triffst Entscheidungen (Steuern oder Subventionen) in unterschiedlichen Berei
 - [Industrie](Bereich-Industrie)
 - ...
 
-Die meisten Maßnahmen kosten etwas, die Steuereinnahmen sind mitunter ebenfalls davon abhängig (positiv wie negativ). Das bestimmt, wie viele Schulden pro Jahr du machst. 
+Die meisten Maßnahmen kosten etwas, die Steuereinnahmen sind mitunter ebenfalls davon abhängig (positiv wie negativ). Das bestimmt, wie viele Schulden pro Jahr du machst. Erhöhst du die Steuern, steigt die Unzufriedenheit der Bevölkerung. Höhere Schulden führen jedoch früher oder später zu Inflation, diese zu höheren Preisen für die Verbraucher, was ebenfalls die Unzufriedenheit erhöht.
 
-Dein Erfolg misst sich an Indikatoren, die sich jährlich aktualisieren:
-
-- CO2-Entstehung (ggf. vom Restbudget herunter gerechnet)
-- Schuldenberg
-- Wirtschaftsleistung
-- Arbeitslosenquote
-- Beliebtheit in der Bevölkerung (wirst du wiedergewählt?)
+Wirst du nicht wiedergewählt, ist das Spiel zu Ende und es wird Bilanz gezogen: wie viel Temperaturanstieg hast du zu verantworten? Wie teuer ist das Ganze geworden? Wie viele Menschen sind arbeitslos und auf wie vielen Schulden sitzen wir?

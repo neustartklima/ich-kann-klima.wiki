@@ -1,7 +1,7 @@
 # Entscheidungsmöglichkeiten
 
   - [Kohleverstromung verbieten](Kohleverstromung-verbieten)
-  - Der Energiemix wird dem Markt überlassen
+  - [Der Energiemix wird dem Markt überlassen](Energiemix-regelt-der-Markt)
   - Kernenergienutzung verlängern
   - Subventionen für Windkraft
   - Abstandsregel für Windkraftanlagen verschärfen

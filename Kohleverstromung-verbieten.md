@@ -1,8 +1,8 @@
-# Gesetzesvorschlag
+## Gesetzesvorschlag
 
 Die Verstromung von Kohle zur Erzeugung von Strom wird verboten.
 
-# Folgen
+## Folgen
 
 - Ab dem Zeitpunkt, zu dem das Gesetz in Kraft tritt, werden pro Jahr 200 Mio t CO2 weniger ausgestoßen.
 - Aufgrund der erteilten Lizenzen muss den Kraftwerksbetreibern eine Entschädigung gezahlt werden.

@@ -13,3 +13,7 @@ Willkommen im ich-kann-klima wiki!
 
 - [Zielgruppen](Zielgruppen)
 - [Spielablauf](Spielablauf)
+
+# Implementierung
+
+- [Datenstrukturen und Funktionen](Datenstrukturen-und-Funktionen)

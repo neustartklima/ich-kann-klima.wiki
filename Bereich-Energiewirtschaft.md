@@ -1,6 +1,6 @@
 # Entscheidungsmöglichkeiten
 
-  - [Kohleverbrennung verbieten](Kohleverbrennung verbieten)
+  - [Kohleverbrennung verbieten](Kohleverbrennung-verbieten)
   - Der Energiemix wird dem Markt überlassen
   - Kernenergienutzung verlängern
   - Subventionen für Windkraft

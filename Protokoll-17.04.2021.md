@@ -15,3 +15,19 @@
 - Zufallsfaktor
 - Selbst Wissen beitragen - Veränderbar?
 
+2. Neue Mitglieder:innen
+
+- Aktuell beschäftigen wir uns mit unserer Richtung/Vorstellung 
+- Erst dann schreiben wir neue Leute an
+
+3. Strukturierung
+
+- Wollen wir auf CryptPad umsteigen? 
+- Document für Interne Infos/Protokolle - Links und offene Infos ins Wiki
+
+4. TODO 
+
+- Was gibt es schon Ähnliches?
+- Designbeispiele zusammenstellen (Um eigene Vorstellung zu Kommunizieren)
+- Übertragen von Daten in Wiki - CryptPad
+- Bis nächsten Donnerstag

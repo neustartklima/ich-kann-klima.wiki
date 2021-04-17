@@ -2,7 +2,7 @@ Inspiration und Zusatzinfos
 
 Wissenschaftliche Unterstützung zur Ausgestaltung des Rechners:
 
-- [www.global-energy-solutions.org](https://global-energy-solutions.org/)
+- [www.global-energy-solutions.org/](https://global-energy-solutions.org/)
 - [www.desertec.org/](https://www.desertec.org/)
 - [www.fawn-ulm.de/](https://www.fawn-ulm.de/)
 - [www.allianz-entwicklung-klima.de/](https://allianz-entwicklung-klima.de/)

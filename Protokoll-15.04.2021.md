@@ -30,4 +30,5 @@
 - Was gibt es schon Ähnliches?
 - Designbeispiele zusammenstellen (Um eigene Vorstellung zu Kommunizieren)
 - Übertragen von Daten in Wiki - CryptPad
-- Bis nächsten Donnerstag
+
+5. Nächstes Treffen Mittwoch 20:00 Uhr

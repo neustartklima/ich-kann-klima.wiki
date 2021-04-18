@@ -1,6 +1,6 @@
-Inspiration und Zusatzinfos
+## Inspiration und Zusatzinfos
 
-Wissenschaftliche Unterstützung zur Ausgestaltung des Rechners:
+## Wissenschaftliche Unterstützung zur Ausgestaltung des Rechners:
 
 - [www.global-energy-solutions.org/](https://global-energy-solutions.org/)
 - [www.desertec.org/](https://www.desertec.org/)
@@ -14,6 +14,10 @@ Wissenschaftliche Unterstützung zur Ausgestaltung des Rechners:
 - [Planspiel Betriebswirtschaft](https://www.test.de/Planspiele-Betriebswirtschaft-Spielspass-fuer-die-Karriere-1840744-4106152/)
 - [Carbon Capture and Utilization (CCU)](https://www.fawn-ulm.de/wp-content/uploads/2020/06/Methanol%C3%B6konomie-und-Bodenverbesserung_DE.pdf) für Methanol-Ökonomie 
 
-Ähnliche Beispiele:
+## Ähnliche Beispiele
 
 - [bremen-bewegen.de](https://www.bremen-bewegen.de/bewertung)
+
+## Daten
+
+- https://github.com/owid/co2-data

@@ -17,7 +17,3 @@
 ## Ähnliche Beispiele
 
 - [bremen-bewegen.de](https://www.bremen-bewegen.de/bewertung)
-
-## Daten
-
-- https://github.com/owid/co2-data
